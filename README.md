@@ -1,4 +1,4 @@
-# Exercices Python — Les bases
+# Exercices Python - Les bases
 
 Les scripts vus en cours pour découvrir Python : variables, saisies, conditions et boucles.
 
